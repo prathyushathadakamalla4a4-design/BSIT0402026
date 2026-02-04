@@ -10,6 +10,7 @@ public class Base extends Locator
 WebDriver driver;
 
 
+
 // constructor :- default constructor because browser we can select default we can resuable browsers
 
 // default constructor
