@@ -8,7 +8,7 @@ import org.openqa.selenium.ie.InternetExplorerDriver;
 public class Base extends Locator
 {
 WebDriver driver;
-
+//pra
 
 
 // constructor :- default constructor because browser we can select default we can resuable browsers
